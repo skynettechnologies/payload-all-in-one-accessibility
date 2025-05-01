@@ -1,9 +1,5 @@
-import { BeforeDashboardClient as BeforeDashboardClient_fc6e7dd366b9e2c8ce77d31252122343 } from 'plugin-package-name-placeholder/client'
-import { BeforeDashboardServer as BeforeDashboardServer_c4406fcca100b2553312c5a3d7520a3f } from 'plugin-package-name-placeholder/rsc'
+import { BeforeDashboardClient as BeforeDashboardClient_d72e7832756caf48b4dd8a3c8e80f245 } from 'payload-all-in-one-accessibility/client'
 
 export const importMap = {
-  'plugin-package-name-placeholder/client#BeforeDashboardClient':
-    BeforeDashboardClient_fc6e7dd366b9e2c8ce77d31252122343,
-  'plugin-package-name-placeholder/rsc#BeforeDashboardServer':
-    BeforeDashboardServer_c4406fcca100b2553312c5a3d7520a3f,
+  "payload-all-in-one-accessibility/client#BeforeDashboardClient": BeforeDashboardClient_d72e7832756caf48b4dd8a3c8e80f245
 }

@@ -11,25 +11,18 @@
     "../src/**/*.ts",
     "../src/**/*.tsx",
     "next.config.mjs",
-    ".next/types/**/*.ts"
+    ".next/types/**/*.ts",
+    "../src/components/CustomPluginModal.tsx"
   ],
   "compilerOptions": {
     "baseUrl": "./",
     "paths": {
-      "@payload-config": [
-        "./payload.config.ts"
-      ],
-      "payload-all-in-one-accessibility": [
-        "../src/index.ts"
-      ],
-      "payload-all-in-one-accessibility/client": [
-        "../src/exports/client.ts"
-      ],
-      "payload-all-in-one-accessibility/rsc": [
-        "../src/exports/rsc.ts"
-      ]
+      "@payload-config": ["./payload.config.ts"],
+      "payload-all-in-one-accessibility": ["../src/index.ts"],
+      "payload-all-in-one-accessibility/client": ["../src/exports/client.ts"],
+      "payload-all-in-one-accessibility/rsc": ["../src/exports/rsc.ts"]
     },
     "noEmit": true,
-    "emitDeclarationOnly": false,
+    "emitDeclarationOnly": false
   }
 }

@@ -1,9 +1,32 @@
 {
   "name": "payload-all-in-one-accessibility",
   "version": "1.0.0",
-  "description": "A blank template to get started with Payload 3.0",
+  "description": "Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA compliance!",
   "license": "MIT",
   "type": "module",
+  "keywords": [
+    "payload",
+    "payload-plugin",
+    "cms",
+    "headless",
+    "gui",
+    "admin",
+    "All in One Accessibility",
+    "ADA",
+    "All in One Accessibility payload",
+    "All in One Accessibility javascript",
+    "payload Plugin All in One Accessibility",
+    "payload-all-in-one-accessibility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skynettechnologies/payload-all-in-one-accessibility"
+  },
+  "bugs": {
+    "url": "https://github.com/skynettechnologies/payload-all-in-one-accessibility/issues"
+  },
+  "homepage": "https://github.com/skynettechnologies/payload-all-in-one-accessibility#readme",
+  "author": "Skynet Technologies USA LLC <developer3@skynettechnologies.com>",
   "exports": {
     ".": {
       "import": "./src/index.ts",
@@ -71,10 +94,15 @@
     "qs-esm": "7.0.2",
     "react": "19.1.0",
     "react-dom": "19.1.0",
+    "styled-components": "^6.1.17",
+    "react-router-dom": "^7.5.3",
     "rimraf": "3.0.2",
     "sharp": "0.32.6",
     "sort-package-json": "^2.10.0",
-    "typescript": "5.7.3"
+    "typescript": "5.7.3",
+    "react-bootstrap": "^2.10.9",
+    "prop-types": "^15.8.1",
+    "bootstrap": "^5.3.5"
   },
   "peerDependencies": {
     "payload": "^3.29.0"
