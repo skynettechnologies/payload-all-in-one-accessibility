@@ -262,10 +262,14 @@ The settings follow the admin panel's light or dark theme. Only admins (see the 
 
 ## Development
 
+Building needs Node.js 22.18 or newer (the version in `.nvmrc` is used by `nvm use`). The scripts work with npm and pnpm.
+
 ```bash
-pnpm install
-pnpm build        # builds the settings page (views/ and assets/) and compiles src/ to dist/
-pnpm pack         # payload-all-in-one-accessibility-<version>.tgz, to install in a test project
+nvm use
+pnpm install      # or npm install
+npm run build     # builds the settings page (views/ and assets/) and compiles src/ to dist/
+npm pack          # payload-all-in-one-accessibility-<version>.tgz, to install in a test project
+npm publish       # builds first (prepublishOnly), then publishes to npm
 ```
 
 | Folder | Contents |

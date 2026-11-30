@@ -23,7 +23,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/skynettechnologies/payload-all-in-one-accessibility"
+    "url": "git+https://github.com/skynettechnologies/payload-all-in-one-accessibility.git"
   },
   "bugs": {
     "url": "https://github.com/skynettechnologies/payload-all-in-one-accessibility/issues"
@@ -58,16 +58,16 @@
     "dist"
   ],
   "scripts": {
-    "build": "pnpm clean && pnpm build:page && pnpm build:types && pnpm build:swc",
-    "build:page": "node scripts/build-settings-page.ts",
+    "build": "npm run clean && npm run build:page && npm run build:types && npm run build:swc",
+    "build:page": "node scripts/check-node.mjs && node scripts/build-settings-page.ts",
     "build:swc": "swc ./src -d ./dist --config-file .swcrc --strip-leading-paths",
     "build:types": "tsc --outDir dist --rootDir ./src",
     "clean": "rimraf dist src/settings/generated",
     "lint": "eslint",
     "lint:fix": "eslint ./src --fix",
-    "pack:local": "pnpm build && pnpm pack",
-    "prepublishOnly": "pnpm build",
-    "typecheck": "pnpm build:page && tsc --noEmit"
+    "pack:local": "npm run build && npm pack",
+    "prepublishOnly": "npm run build",
+    "typecheck": "npm run build:page && tsc --noEmit"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.2.0",
